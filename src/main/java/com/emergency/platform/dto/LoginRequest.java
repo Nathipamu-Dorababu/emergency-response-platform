@@ -12,19 +12,19 @@ public class LoginRequest {
     @NotBlank(message = "Password is required")
     private String password;
 
-    public @NotBlank(message = "Email is required") @Email(message = "Please provide a valid email") String getEmail() {
+    public String getEmail() {
         return email;
     }
 
-    public void setEmail(@NotBlank(message = "Email is required") @Email(message = "Please provide a valid email") String email) {
+    public void setEmail(String email) {
         this.email = email;
     }
 
-    public @NotBlank(message = "Password is required") String getPassword() {
+    public String getPassword() {
         return password;
     }
 
-    public void setPassword(@NotBlank(message = "Password is required") String password) {
+    public void setPassword(String password) {
         this.password = password;
     }
 }
